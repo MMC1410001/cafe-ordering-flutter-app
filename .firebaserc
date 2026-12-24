@@ -1,0 +1,11 @@
+{
+  "projects": {
+    "default": "acmecafe",
+    "prod": "acmevoice-pharma",
+    "deployment1": "acmevoice-eth",
+    "first deployment": "acmevoice-arab",
+    "initial": "acmevoice-debtcollect"
+  },
+  "targets": {},
+  "etags": {}
+}
